@@ -1,0 +1,32 @@
+@startuml Sistema_Gestion_Alamcenamiento
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Encargado Compras" as EC
+actor "Operario Almacén" as OA
+actor "Vendedor" as V
+actor "Gestor Inventario" as GI
+actor "Administrador" as AD
+actor "Encargado Seguridad" as ES
+
+rectangle "Sistema de Gestión de Inventario" {
+  usecase "Registrar Entrada Mercancía" as UC1
+  usecase "Generar Etiquetas Barcode" as UC2
+  usecase "Consultar Disponibilidad Real" as UC4
+  usecase "Generar Lista Picking" as UC5
+  usecase "Recibir Alerta Stock Mínimo" as UC3
+  usecase "Generar Reporte Rotación" as UC6
+  usecase "Consultar Log Auditoría" as UC7
+  
+  UC1 ..> UC3 : <<include>>
+  UC5 --|> UC4 : <<extends>>
+}
+
+EC -- UC1
+OA -- UC2
+OA -- UC5
+V -- UC4
+GI -- UC3
+AD -- UC6
+ES -- UC7
+@enduml

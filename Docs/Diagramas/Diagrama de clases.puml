@@ -1,0 +1,46 @@
+@startuml Sistema_Gestion_Alamcenamiento
+class Producto {
+  - String id_sku
+  - String nombre
+  - int stock_actual
+  - int stock_minimo
+  - String ubicacion_pasillo
+  + actualizarStock(cantidad)
+  + verificarAlerta(): boolean
+}
+
+class Movimiento {
+  - DateTime fecha
+  - String tipo (ENTRADA/SALIDA)
+  - int cantidad
+  + registrarLog()
+}
+
+class Usuario {
+  - int id_usuario
+  - String nombre
+  - String rol
+}
+
+class Auditoria {
+  - int id_log
+  - DateTime timestamp
+  - String accion
+  - String valor_anterior
+  - String valor_nuevo
+}
+
+class Pedido {
+  - String id_pedido
+  - String estado
+  + generarListaPicking()
+}
+
+'Relacionesp
+Producto "1" *-- "0..*" Movimiento : contiene
+Usuario "1" -- "0..*" Movimiento : realiza
+Usuario "1" -- "0..*" Auditoria : genera (trazabilidad)
+Movimiento "1" -- "1" Auditoria : dispara
+Pedido "1" o-- "1..*" Producto : incluye (agregación)
+
+@enduml
