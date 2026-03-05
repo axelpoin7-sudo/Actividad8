@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionAlmacen")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a88f2597310d2be13bd53f3eb57a8f55ca2100a")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionAlmacen")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionAlmacen")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

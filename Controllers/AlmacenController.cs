@@ -8,13 +8,14 @@ namespace GestionAlmacen.Controllers
 {
     public class AlmacenController
     {
-        // Obtener todos los productos (HU-04)
         public List<Producto> ListarProductos()
         {
-            using (var db = new AlmacenContext()) return db.Productos.ToList();
+            using (var db = new AlmacenContext())
+            {
+                return db.Productos.ToList();
+            }
         }
 
-        // Obtener bajo stock (HU-03)
         public List<Producto> ListarAlertas()
         {
             using (var db = new AlmacenContext()) 
