@@ -1,0 +1,4 @@
+E:\GestionAlmacen\obj\Debug\net9.0-windows\GestionAlmacen.GeneratedMSBuildEditorConfig.editorconfig
+E:\GestionAlmacen\obj\Debug\net9.0-windows\GestionAlmacen.AssemblyInfoInputs.cache
+E:\GestionAlmacen\obj\Debug\net9.0-windows\GestionAlmacen.AssemblyInfo.cs
+E:\GestionAlmacen\obj\Debug\net9.0-windows\GestionAlmacen.csproj.CoreCompileInputs.cache
