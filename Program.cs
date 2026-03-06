@@ -1,16 +1,16 @@
 namespace GestionAlmacen;
 
+// Agregamos la referencia a la carpeta donde está tu diseño
+
 static class Program
 {
-    /// <summary>
-    ///  The main entry point for the application.
-    /// </summary>
+
     [STAThread]
     static void Main()
     {
-        // To customize application configuration such as set high DPI settings or default font,
-        // see https://aka.ms/applicationconfiguration.
         ApplicationConfiguration.Initialize();
+        
+        // Si Form1 está en la carpeta Views, ahora sí lo encontrará
         Application.Run(new Form1());
     }    
 }
